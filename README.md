@@ -25,9 +25,9 @@ release.
 Fricke, R., Eschmeyer, W. N. & Van der Laan, R. (eds) 2024. ESCHMEYER’S
 CATALOG OF FISHES: GENERA, SPECIES, REFERENCES.
 (<http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp>).
-Electronic version accessed 06 December 2026.
+Electronic version accessed 07 December 2026.
 
 Van der Laan, R., Fricke, R. & Eschmeyer, W. N. (eds) 2024. ESCHMEYER’S
 CATALOG OF FISHES: CLASSIFICATION.
 (<http://www.calacademy.org/scientists/catalog-of-fishes-classification/>).
-Electronic version accessed 06 December 2026.
+Electronic version accessed 07 December 2026.
