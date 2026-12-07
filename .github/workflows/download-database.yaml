@@ -25,14 +25,6 @@ jobs:
           extra-packages: |
             any::janitor
 
-      - name: Test ECoF connection
-        run: |
-          URL=https://researcharchive.calacademy.org/research/ichthyology/catalog/SpeciesByFamily.asp
-          echo "--- default curl ---"
-          curl -sS -o /dev/null -w "%{http_code}\n" --max-time 30 "$URL" || true
-          echo "--- browser user agent ---"
-          curl -sS -o /dev/null -w "%{http_code}\n" --max-time 30 -A "Mozilla/5.0" "$URL" || true
-
       - name: Download ECoF
         run: Rscript -e 'source("download_ECoF.R")'
 
