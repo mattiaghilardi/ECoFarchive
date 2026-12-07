@@ -2,8 +2,9 @@ name: download-ECoF
 
 # Run at 00:00 UTC every day
 on:
-  schedule:
-    - cron:  '0 0 * * *'
+  workflow_dispatch:
+  # schedule:
+  #   - cron:  '0 0 * * *'
 
 jobs:
   download-ECoF:
